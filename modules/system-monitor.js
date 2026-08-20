@@ -1,7 +1,10 @@
+// Se importa el modulo [os] usando la sintaxis moderna de ES6
 import os from "node:os";
 
 export default function systemMonitor() {
+  // Función principal que se encarga de mostrar la información del equipo en pantalla
   function mostrarInformacion() {
+    // Limpia todo el texto anterior de la consola
     console.clear();
 
     console.log("🖥️  Monitor de Sistema");
@@ -20,6 +23,7 @@ export default function systemMonitor() {
     console.log("========================\n");
   }
 
+  // Ejecuta la función principal cada 5 segundos (5000ms)
   const intervalId = setInterval(() => {
     mostrarInformacion();
   }, 5000);

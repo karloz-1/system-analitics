@@ -6,6 +6,7 @@ export default function cliTool() {
   process.stdin.on("data", (data) => {
     const input = data.trim().toLowerCase();
 
+    // Compara el texto del input para ingresar al caso correspondiente
     switch (input) {
       case "hola":
         console.log("¡Hola! ¿Cómo estás?");
